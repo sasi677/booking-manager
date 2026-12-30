@@ -1,0 +1,9 @@
+{% extends "bookings/base.html" %}
+{% block content %}
+<h2>{% if booking %}Edit booking{% else %}Add booking{% endif %}</h2>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button>Save booking</button> <a href="{% url 'list' %}">Cancel</a>
+</form>
+{% endblock %}
