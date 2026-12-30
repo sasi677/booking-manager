@@ -1,6 +1,22 @@
-git init
-git add .
-git commit -m "Move project to the main folder"
-git branch -M main
-git remote add origin https://github.com/sasi677/booking-manager.git
-git push -f origin main
+# Service Booking Manager
+
+A web app to add, view, search, edit and delete service bookings.
+
+## Built with
+Python, Django, SQLite
+
+## How to run (Python 3.12 or newer)
+```bash
+python -m pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+```
+Then open http://127.0.0.1:8000
+
+## Run tests
+```bash
+python manage.py test
+```
+
+## Note
+For local use only. It has no login.
